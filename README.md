@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://fundlink.cr315.com"><b>下载 → fundlink.cr315.com</b></a>
+  <a href="https://fundlink.cr315.com"><b>下载中心 · fundlink.cr315.com</b></a>
 </p>
 
 <p align="center"><sub>源码不公开，本仓库承载发布说明与安装包索引 · 问题走 <a href="https://github.com/rizona27/fundlink/issues">Issues</a> 或应用内「反馈」</sub></p>
