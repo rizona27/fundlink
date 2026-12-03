@@ -5,7 +5,6 @@
 <h1 align="center">FundLink — 基金持仓管理工具</h1>
 
 <p align="center"><b>多客户 · 穿透式管理与分析</b></p>
-<p align="center"><sub>离线运行 · 数据全库加密</sub></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-%3E%3D3.35-02569B?logo=flutter&logoColor=white" alt="Flutter" />
@@ -14,11 +13,7 @@
   <img src="https://img.shields.io/github/v/release/rizona27/fundlink?label=version&color=4F46E5" alt="Version" />
 </p>
 
-<p align="center">
-  <a href="https://fundlink.cr315.com"><b>下载中心 · fundlink.cr315.com</b></a>
-</p>
-
-<p align="center"><sub>本页为项目发布说明与安装索引 · 欢迎在 <a href="https://github.com/rizona27/fundlink/issues">Issues</a> 或应用内「反馈」相关问题</sub></p>
+<p align="center"><sub>本页为项目发布说明与安装索引。</sub></p>
 
 ---
 
