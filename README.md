@@ -8,8 +8,8 @@
 <p align="center"><sub>离线运行 · 数据全库加密</sub></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-%3E%3D3.27-02569B?logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-%3E%3D3.6-0175C2?logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Flutter-%3E%3D3.35-02569B?logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-%3E%3D3.9-0175C2?logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/platform-iOS%20%7C%20Android%20%7C%20Windows%20%7C%20macOS-35658F" alt="Platform" />
   <img src="https://img.shields.io/github/v/release/rizona27/fundlink?label=version&color=4F46E5" alt="Version" />
 </p>
@@ -120,7 +120,7 @@
 
 **QDII 判定**：名称关键词、前十大持仓市场、数据源会话证据三路加权，不靠名称单点判断 —— 名称里没有「QDII」字样的美股基金也不会被当成 A 股基金处理。
 
-**精度公开**：与主流第三方源在同一持仓样本上的每日误差（MAE / 方向准确率 / 命中率）自动生成 —— [查看当日精度报告 →](https://fundlink.cr315.com/model)
+**精度公开**：与主流第三方源在同一持仓样本上的每日误差（MAE / 方向准确率 / 命中率）自动生成 —— [查看当日精度报告](https://fundlink.cr315.com/model)
 
 ---
 
@@ -141,8 +141,8 @@
 
 ## 更新日志
 
-<details>
-<summary><b>最近版本 — 点击展开</b></summary>
+<details open>
+<summary><b>最近版本</b></summary>
 
 <!-- CHANGELOG:START -->
 
@@ -157,8 +157,6 @@
 完整历史见 [Releases](https://github.com/rizona27/fundlink/releases) 或应用内「版本检测 → 更新历史」。
 
 </details>
-
-> 这一块由 public 仓库的 Release 自动生成，不要手改 —— 发版后由工作流重写。
 
 ---
 
